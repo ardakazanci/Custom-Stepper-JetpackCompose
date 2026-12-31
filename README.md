@@ -23,9 +23,11 @@ A number stepper you drag instead of tap. Pull it right to count up or left to c
 
 The shadow uses the `dropShadow` API from Compose UI 1.9.0-alpha04. Later versions changed it, so adjust that call if you use a newer Compose.
 
-## Use it
+## Run it
 
-The Gradle wrapper and version catalog aren't in this repository, so it doesn't build as cloned. Copy the composables from [`MainActivity.kt`](app/src/main/java/com/ardakazanci/stepper/MainActivity.kt) into a Compose project instead.
+Clone the repository, open it in Android Studio and run the `app` configuration on a device or emulator with Android 7.0 (API 24) or later. To build from the terminal, use `./gradlew assembleDebug`.
+
+To use the code in your own project, start from [`MainActivity.kt`](app/src/main/java/com/ardakazanci/stepper/MainActivity.kt).
 
 ## License
 
